@@ -10,7 +10,7 @@ Welcome to GDB Online.
 
 int main()
 {
-    printf("Adios mundo");
+    printf("Pepe mundo");
 
     return 0;
 }
